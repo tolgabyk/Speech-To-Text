@@ -1,0 +1,6 @@
+streamlit
+tempfile
+pydub
+subprocess
+os
+speech_recognition
